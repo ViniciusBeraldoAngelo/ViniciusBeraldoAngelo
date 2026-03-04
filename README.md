@@ -3,7 +3,7 @@
 ## 👨‍💻 Sobre mim
 Me chamo **Vinicius Beraldo Angelo**, sou goiano e tenho 22 anos. Atualmente curso **Engenharia de Software pela UniGoiás**.
 
-Sempre fui movido pela curiosidade e pelo desejo de aprender. Acredito que a tecnologia tem o poder de transformar o mundo — e é por isso que quero dominar o máximo possível de ferramentas, linguagens e soluções. Estou nessa jornada para evoluir constantemente, contribuir com projetos incríveis e deixar minha marca positiva no mundo.
+Sempre fui movido pela curiosidade e pelo desejo de aprender. Acredito que a tecnologia tem o poder de transformar o mundo e é por isso que quero dominar o máximo possível de ferramentas, linguagens e soluções. Estou nessa jornada para evoluir constantemente, contribuir com projetos incríveis e deixar minha marca positiva no mundo.
 
 Seja muito bem-vindo(a) ao meu GitHub!
 
