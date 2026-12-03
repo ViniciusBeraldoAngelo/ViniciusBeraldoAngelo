@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Vinicius Beraldo Angelo · Da energia solar para o Desenvolvimento Backend · Java, Spring Boot, PostgreSQL">
+  <img src="assets/header.svg" width="100%" alt="Vinicius Beraldo Angelo · Desenvolvedor Backend em formação · Java, Spring Boot, PostgreSQL">
 </p>
 
 <p align="center">

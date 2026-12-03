@@ -1,54 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img">
 <defs>
-  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1" fill="#1A2130"/>
-  </pattern>
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-  </style>
-  
-  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#F5A524" stop-opacity="0.38"/>
-    <stop offset="1" stop-color="#F5A524" stop-opacity="0"/>
-  </linearGradient>
-  <radialGradient id="glow">
-    <stop offset="0" stop-color="#FFCF6B" stop-opacity="0.55"/>
-    <stop offset="1" stop-color="#FFCF6B" stop-opacity="0"/>
-  </radialGradient>
-  <path id="curve" d="M724,290 C790,290 850,112 920,112 C990,112 1050,290 1116,290"/>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1A2130"/></pattern>
+  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
 </defs>
 <rect x="1" y="1" width="1198" height="378" rx="20" fill="#0B0F17" stroke="#1F2633" stroke-width="1.5"/>
 <rect x="1" y="1" width="1198" height="378" rx="20" fill="url(#dots)"/>
 
-<circle cx="72" cy="86" r="5" fill="#3FB950">
-  <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
-</circle>
+<circle cx="72" cy="86" r="5" fill="#3FB950"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
 <text x="86" y="91" class="mono" font-size="15" fill="#8B95A5">disponível · estágio ou júnior em backend</text>
 <text x="62" y="160" class="sans" font-size="56" font-weight="700" fill="#F0F3F6">Vinicius Beraldo</text>
 <text x="62" y="222" class="sans" font-size="56" font-weight="700" fill="#F5A524">Angelo</text>
-<text x="64" y="268" class="sans" font-size="21" fill="#C9D1D9">Da energia solar para o desenvolvimento backend</text>
+<text x="64" y="268" class="sans" font-size="21" fill="#C9D1D9">Desenvolvedor Backend em formação · Goiânia, GO</text>
 <rect x="64.0" y="298" width="65.2" height="33" rx="16.5" fill="#17130B" stroke="#3A2E14"/><text x="96.6" y="319.9" text-anchor="middle" class="mono" font-size="15" fill="#FFCF6B">Java</text><rect x="139.2" y="298" width="130.3" height="33" rx="16.5" fill="#17130B" stroke="#3A2E14"/><text x="204.3" y="319.9" text-anchor="middle" class="mono" font-size="15" fill="#FFCF6B">Spring Boot</text><rect x="279.5" y="298" width="121.0" height="33" rx="16.5" fill="#17130B" stroke="#3A2E14"/><text x="340.0" y="319.9" text-anchor="middle" class="mono" font-size="15" fill="#FFCF6B">PostgreSQL</text>
 
 <rect x="700" y="48" width="440" height="284" rx="14" fill="#0F1520" stroke="#1F2633"/>
-<text x="724" y="80" class="mono" font-size="13" fill="#8B95A5">curva de geração · usina fotovoltaica</text>
-<text x="1116" y="80" text-anchor="end" class="mono" font-size="13" fill="#6E7681">kW</text>
-<line x1="724" y1="150" x2="1116" y2="150" stroke="#1F2633" stroke-dasharray="3 6"/><line x1="724" y1="210" x2="1116" y2="210" stroke="#1F2633" stroke-dasharray="3 6"/><line x1="724" y1="270" x2="1116" y2="270" stroke="#1F2633" stroke-dasharray="3 6"/>
-<line x1="724" y1="290" x2="1116" y2="290" stroke="#2A3242"/>
-<path d="M724,290 C790,290 850,112 920,112 C990,112 1050,290 1116,290 L1116,290 L724,290 Z" fill="url(#area)" opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="1.6s" fill="freeze"/>
-</path>
-<path d="M724,290 C790,290 850,112 920,112 C990,112 1050,290 1116,290" fill="none" stroke="#F5A524" stroke-width="3" stroke-linecap="round"
-      pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
-  <animate attributeName="stroke-dashoffset" from="100" to="0" dur="2.2s" fill="freeze"/>
-</path>
-<text x="724" y="314" text-anchor="middle" class="mono" font-size="12" fill="#6E7681">06h</text><text x="822" y="314" text-anchor="middle" class="mono" font-size="12" fill="#6E7681">09h</text><text x="920" y="314" text-anchor="middle" class="mono" font-size="12" fill="#6E7681">12h</text><text x="1018" y="314" text-anchor="middle" class="mono" font-size="12" fill="#6E7681">15h</text><text x="1116" y="314" text-anchor="middle" class="mono" font-size="12" fill="#6E7681">18h</text>
-<g>
-  <circle r="20" fill="url(#glow)"/>
-  <circle r="7" fill="#FFCF6B"/>
-  <animateMotion dur="7s" begin="0s" repeatCount="indefinite" rotate="0">
-    <mpath href="#curve"/>
-  </animateMotion>
-</g>
-
+<rect x="716" y="64" width="44" height="24" rx="6" fill="#0F2A1A" stroke="#1F5133"/>
+<text x="738" y="81" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#3FB950">GET</text>
+<text x="772" y="81" class="mono" font-size="14" fill="#C9D1D9">/api/devs/vinicius</text>
+<text x="1124" y="81" text-anchor="end" class="mono" font-size="12" fill="#3FB950" opacity="0">200 OK · 42 ms
+  <animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.2s" fill="freeze"/></text>
+<line x1="700" y1="104" x2="1140" y2="104" stroke="#1F2633"/>
+<text x="724" y="140" class="mono" font-size="13" xml:space="preserve" opacity="0"><tspan fill="#8B95A5">{</tspan><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur="0.25s" fill="freeze"/></text><text x="724" y="162" class="mono" font-size="13" xml:space="preserve" opacity="0">  <tspan fill="#79C0FF">"cargo"</tspan><tspan fill="#8B95A5">: </tspan><tspan fill="#FFCF6B">"Desenvolvedor Backend"</tspan><tspan fill="#8B95A5">,</tspan><animate attributeName="opacity" from="0" to="1" begin="0.68s" dur="0.25s" fill="freeze"/></text><text x="724" y="184" class="mono" font-size="13" xml:space="preserve" opacity="0">  <tspan fill="#79C0FF">"stack"</tspan><tspan fill="#8B95A5">: [</tspan><tspan fill="#FFCF6B">"Java"</tspan><tspan fill="#8B95A5">, </tspan><tspan fill="#FFCF6B">"Spring Boot"</tspan><tspan fill="#8B95A5">, </tspan><tspan fill="#FFCF6B">"PostgreSQL"</tspan><tspan fill="#8B95A5">],</tspan><animate attributeName="opacity" from="0" to="1" begin="0.86s" dur="0.25s" fill="freeze"/></text><text x="724" y="206" class="mono" font-size="13" xml:space="preserve" opacity="0">  <tspan fill="#79C0FF">"foco"</tspan><tspan fill="#8B95A5">: </tspan><tspan fill="#FFCF6B">"APIs REST"</tspan><tspan fill="#8B95A5">,</tspan><animate attributeName="opacity" from="0" to="1" begin="1.04s" dur="0.25s" fill="freeze"/></text><text x="724" y="228" class="mono" font-size="13" xml:space="preserve" opacity="0">  <tspan fill="#79C0FF">"background"</tspan><tspan fill="#8B95A5">: </tspan><tspan fill="#FFCF6B">"3 anos em energia solar"</tspan><tspan fill="#8B95A5">,</tspan><animate attributeName="opacity" from="0" to="1" begin="1.22s" dur="0.25s" fill="freeze"/></text><text x="724" y="250" class="mono" font-size="13" xml:space="preserve" opacity="0">  <tspan fill="#79C0FF">"certificacao"</tspan><tspan fill="#8B95A5">: </tspan><tspan fill="#FFCF6B">"AWS Cloud Practitioner"</tspan><tspan fill="#8B95A5">,</tspan><animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.25s" fill="freeze"/></text><text x="724" y="272" class="mono" font-size="13" xml:space="preserve" opacity="0">  <tspan fill="#79C0FF">"disponivel"</tspan><tspan fill="#8B95A5">: </tspan><tspan fill="#7EE787">true</tspan><animate attributeName="opacity" from="0" to="1" begin="1.58s" dur="0.25s" fill="freeze"/></text><text x="724" y="294" class="mono" font-size="13" xml:space="preserve" opacity="0"><tspan fill="#8B95A5">}</tspan><animate attributeName="opacity" from="0" to="1" begin="1.76s" dur="0.25s" fill="freeze"/></text>
+<rect x="742" y="302" width="8" height="15" fill="#F5A524" opacity="0">
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.5;0.51" dur="1s" begin="2.2s" repeatCount="indefinite"/>
+</rect>
 </svg>
