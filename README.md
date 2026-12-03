@@ -1,59 +1,46 @@
-# 💻 Olá Mundo! Eu sou o Vinicius!
+<h1 align="center">Vinicius Beraldo Angelo</h1>
 
-## 👨‍💻 Sobre mim
-Me chamo **Vinicius Beraldo Angelo**, sou goiano e tenho 22 anos. Atualmente curso **Engenharia de Software pela UniGoiás**.
+<p align="center">
+  <b>Desenvolvedor Backend em formação · Java · Spring Boot · PostgreSQL</b><br>
+  3 anos no setor de energia solar, hoje como Responsável Técnico · Goiânia, GO
+</p>
 
-Sempre fui movido pela curiosidade e pelo desejo de aprender. Acredito que a tecnologia tem o poder de transformar o mundo e é por isso que quero dominar o máximo possível de ferramentas, linguagens e soluções. Estou nessa jornada para evoluir constantemente, contribuir com projetos incríveis e deixar minha marca positiva no mundo.
+<p align="center">
+  <a href="https://www.linkedin.com/in/vinicius-beraldo-angelo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-Seja muito bem-vindo(a) ao meu GitHub!
+---
 
+### Sobre mim
 
-<p align="left">
-    <a href="https://github.com/ViniciusBeraldoAngelo?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/ViniciusBeraldoAngelo?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/ViniciusBeraldoAngelo?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/ViniciusBeraldoAngelo?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+Comecei como estagiário numa empresa de energia solar e, em cerca de três anos, cheguei a Responsável Técnico. No dia a dia, levanto requisitos com clientes, cuido da conformidade regulatória e faço a ponte com as concessionárias.
 
+Hoje estou migrando para o desenvolvimento backend. Curso Engenharia de Software na UNIGOIÁS e construo sistemas para os problemas que conheço de perto no setor solar.
 
+- 🔭 Agora: **ConectaSolar**, uma plataforma de monitoramento de usinas fotovoltaicas (API em Spring Boot + app web)
+- 🎯 Procurando: estágio ou vaga júnior em desenvolvimento backend
+- ☁️ Certificação: AWS Certified Cloud Practitioner
 
-### 🤖 Linguagens e Tecnologias que estou estudando
+### Projeto em destaque: ConectaSolar
 
-<div style="display: inline_block">
-  <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img align="center" alt="js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img align="center" alt=java src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img align="center" alt=postgres src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img align="center" alt=c++ src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img align="center" alt=c src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+O dono da usina acompanha a geração de energia, organiza as faturas da concessionária e pede serviços à empresa instaladora. Projeto acadêmico feito em dupla.
 
+| Parte | O que é | Stack |
+|---|---|---|
+| [**API**](https://github.com/ViniciusBeraldoAngelo/ConectaSolar---Monitoramento-de-Usinas-Fotovoltaicas/tree/main/codigo-fonte/conectasolar-api) | API REST com login (JWT), usinas, geração, indicadores, faturas e serviços | Java 21 · Spring Boot 3.5 · Spring Security · JPA · PostgreSQL · Flyway · Docker |
+| [**Web**](https://github.com/ViniciusBeraldoAngelo/ConectaSolar---Monitoramento-de-Usinas-Fotovoltaicas/tree/main/codigo-fonte/conectasolar-web) | Dashboard de geração, faturas, relatórios e serviços, ligado à API | React · TypeScript · Tailwind CSS |
 
-### 📊 Estatísticas
+### Stack
 
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="140" 
-    style="padding-right": 10px; 
-    src="https://github-readme-stats.vercel.app/api?username=ViniciusBeraldoAngelo&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="140" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciusBeraldoAngelo&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,react,ts,tailwind,git&theme=dark" alt="Java, Spring, PostgreSQL, Docker, React, TypeScript, Tailwind, Git">
 </p>
+
+<details>
+<summary>🇺🇸 English</summary>
+
+<br>
+
+Backend developer in training (Java, Spring Boot, PostgreSQL), with 3 years in the solar energy industry, where I grew from intern to Technical Manager. I'm studying Software Engineering at UNIGOIÁS and building software for problems I've seen firsthand in the solar sector, starting with **ConectaSolar**, a photovoltaic plant monitoring platform (Spring Boot REST API + React web app). AWS Certified Cloud Practitioner. Open to backend internships and junior roles.
+
+</details>
