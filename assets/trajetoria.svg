@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#1A2130"/>
+  </pattern>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  
+  <linearGradient id="track" x1="200" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#F5A524"/>
+    <stop offset="0.55" stop-color="#FFCF6B"/>
+    <stop offset="1" stop-color="#58A6FF"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="248" rx="20" fill="#0B0F17" stroke="#1F2633" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="248" rx="20" fill="url(#dots)"/>
+
+<text x="48" y="54" class="mono" font-size="14" fill="#8B95A5">// trajetória</text>
+<text x="1152" y="54" text-anchor="end" class="mono" font-size="14" fill="#F5A524">~3 anos no setor solar</text>
+<line x1="200" y1="120" x2="1000" y2="120" stroke="#1F2633" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="120" x2="1000" y2="120" stroke="url(#track)" stroke-width="3" stroke-linecap="round"
+      pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+  <animate attributeName="stroke-dashoffset" from="100" to="0" dur="2s" fill="freeze"/>
+</line>
+<circle cx="1000" cy="120" r="11" fill="none" stroke="#58A6FF" stroke-width="2">
+  <animate attributeName="r" values="11;24" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="200" cy="120" r="11" fill="#0B0F17" stroke="#F5A524" stroke-width="3"/><circle cx="200" cy="120" r="5" fill="#F5A524"/><text x="200" y="170" text-anchor="middle" class="sans" font-size="20" font-weight="600" fill="#F0F3F6">Estágio</text><text x="200" y="196" text-anchor="middle" class="sans" font-size="15" fill="#8B95A5">Projetos de energia solar</text><circle cx="600" cy="120" r="11" fill="#0B0F17" stroke="#F5A524" stroke-width="3"/><circle cx="600" cy="120" r="5" fill="#F5A524"/><text x="600" y="170" text-anchor="middle" class="sans" font-size="20" font-weight="600" fill="#F0F3F6">Responsável Técnico</text><text x="600" y="196" text-anchor="middle" class="sans" font-size="15" fill="#8B95A5">Requisitos, regulação e concessionárias</text><circle cx="1000" cy="120" r="11" fill="#0B0F17" stroke="#58A6FF" stroke-width="3"/><circle cx="1000" cy="120" r="5" fill="#58A6FF"/><text x="1000" y="170" text-anchor="middle" class="sans" font-size="20" font-weight="600" fill="#F0F3F6">Desenvolvimento Backend</text><text x="1000" y="196" text-anchor="middle" class="sans" font-size="15" fill="#8B95A5">Java · Spring Boot · PostgreSQL</text><text x="1000" y="218" text-anchor="middle" class="sans" font-size="15" fill="#8B95A5">Eng. de Software · UNIGOIÁS</text>
+<g transform="translate(967.4,74)"><rect x="0.0" y="0" width="65.2" height="30" rx="15.0" fill="#0D1B2C" stroke="#1C3A5E"/><text x="32.6" y="19.3" text-anchor="middle" class="mono" font-size="12" fill="#58A6FF">agora</text></g>
+
+</svg>
